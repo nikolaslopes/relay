@@ -3,10 +3,20 @@ import type { ReactNode } from "react";
 
 import "./globals.css";
 
+const description =
+  "Operational event board that runs entirely in the browser. Filter the event list, read the volume chart, and acknowledge or resolve the selected event.";
+
+const thumbnail = {
+  url: "/og.png",
+  width: 1200,
+  height: 630,
+  alt: "Relay",
+};
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://relay-eight-woad.vercel.app"),
   title: "Relay",
-  description:
-    "Operational event board that runs entirely in the browser. Filter the event list, read the volume chart, and acknowledge or resolve the selected event.",
+  description,
   applicationName: "Relay",
   icons: {
     icon: [
@@ -14,6 +24,18 @@ export const metadata: Metadata = {
       { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
     ],
     apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
+  },
+  openGraph: {
+    title: "Relay",
+    description,
+    type: "website",
+    images: [thumbnail],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Relay",
+    description,
+    images: [thumbnail],
   },
 };
 
