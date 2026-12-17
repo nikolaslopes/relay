@@ -13,8 +13,12 @@ const thumbnail = {
   alt: "Relay",
 };
 
+const siteUrl = new URL(
+  `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL ?? "nikolaslopes-relay.vercel.app"}`,
+);
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://relay-eight-woad.vercel.app"),
+  metadataBase: siteUrl,
   title: "Relay",
   description,
   applicationName: "Relay",
@@ -29,6 +33,7 @@ export const metadata: Metadata = {
     title: "Relay",
     description,
     type: "website",
+    url: siteUrl,
     images: [thumbnail],
   },
   twitter: {
