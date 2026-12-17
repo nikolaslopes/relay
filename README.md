@@ -4,6 +4,8 @@ Operational event board that runs entirely in the browser. Opening the site show
 
 ![Relay board, with the event list, volume chart, and the selected event](docs/relay.jpg)
 
+Live: https://relay-eight-woad.vercel.app/
+
 ## Scripts
 
 ```bash
