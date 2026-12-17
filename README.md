@@ -2,6 +2,8 @@
 
 Operational event board that runs entirely in the browser. Opening the site shows an operation already in progress: a large event list, a volume chart for the selected period, and the detail of the selected event. Data is generated on the client. There is no backend, database, or authentication.
 
+![Relay board, with the event list, volume chart, and the selected event](docs/relay.jpg)
+
 ## Scripts
 
 ```bash
