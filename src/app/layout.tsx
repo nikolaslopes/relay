@@ -7,7 +7,7 @@ const description =
   "Operational event board that runs entirely in the browser. Filter the event list, read the volume chart, and acknowledge or resolve the selected event.";
 
 const thumbnail = {
-  url: "/og.png",
+  url: "/og.jpg",
   width: 1200,
   height: 630,
   alt: "Relay",
